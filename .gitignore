@@ -1,0 +1,55 @@
+# Dependency directories (node & python)
+node_modules/
+jspm_packages/
+web_resources/
+venv/
+.venv/
+env/
+.env/
+
+# Environment variables & secrets (CRITICAL SECURITY - NEVER REMOVE)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+.env.*
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Build outputs
+dist/
+tmp/
+out/
+build/
+.next/
+.nuxt/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+Thumbs.db
+.DS_Store
