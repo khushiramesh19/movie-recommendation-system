@@ -49,14 +49,7 @@ ai-movie-recommendation-sentiment/
 └── .gitignore                # Root-level ignore rules
 ```
 
----
 
-## Security (Anti-Leak Guarantee)
-
-This project has been engineered with a robust safety structure. A `.gitignore` file at the root blocks `.env` configuration files from ever leaving your machine. If you want to use external APIs like TMDB or YouTube:
-1. Create a `.env` file in the `backend/` directory.
-2. Fill in the keys using `backend/.env.example` as a template.
-3. If no `.env` is created, the system automatically falls back to the high-quality local dataset!
 
 ---
 
